@@ -13,7 +13,10 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8,<9"]
+dev = [
+  "boto3>=1.34,<2",
+  "pytest>=8,<9",
+]
 
 [project.scripts]
 retail-data-generator = "retail_lakehouse.generator:main"
