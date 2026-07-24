@@ -1,0 +1,8 @@
+environment: dev
+aws_region: ap-southeast-1
+catalog: retail_dev
+schema: demand
+timezone: UTC
+forecast_horizon_days: 7
+monthly_budget_usd: 50
+data_quality_threshold_percent: 5
