@@ -1,0 +1,10 @@
+aws_region         = "ap-southeast-1"
+environment        = "dev"
+owner              = "Minh"
+bucket_suffix      = "ducminh-retail-02102004"
+notification_email = "leducminh583@gmail.com"
+monthly_budget_usd = 50
+
+# Keep empty in Stage 2. Fill with values supplied by Databricks in Stage 3.
+databricks_principal_arn = ""
+databricks_external_id   = ""

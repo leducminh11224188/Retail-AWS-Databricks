@@ -10,7 +10,7 @@ Data Generator -> S3 -> Lambda validation -> Auto Loader
 ## Trạng thái triển khai
 
 - [x] Stage 1: Repository, data contract, data generator, unit tests
-- [ ] Stage 2: Terraform và AWS ingestion
+- [x] Stage 2: Terraform và AWS ingestion
 - [ ] Stage 3: Databricks Bronze/Silver/Gold
 - [ ] Stage 4: Feature engineering và MLflow
 - [ ] Stage 5: Workflow, dashboard, monitoring và cost controls

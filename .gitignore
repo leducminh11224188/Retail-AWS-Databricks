@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.test-tmp/
 .local-data/
 *.egg-info/
 dist/
